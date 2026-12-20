@@ -40,3 +40,7 @@ footer p{color:#b9cdc4;margin-bottom:14px}
 footer .logo{margin:0 auto 14px}
 footer a{color:#dce8e2;text-decoration:none}
 @media(max-width:600px){header{justify-content:center}nav ul{gap:16px;justify-content:center}.hero h1{font-size:40px}section{padding:50px 18px}h2{font-size:30px}[class*="stats"]{gap:28px}}
+[class*="stats"]{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+[class*="stat"]{flex:1 1 140px;padding:18px 12px}
+span[class*="label"]{display:block;color:#71827b;font-size:13px}
+span[class*="value"]{display:block;color:#124734;font-weight:800;font-size:20px;margin-top:4px}
