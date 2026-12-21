@@ -46,3 +46,4 @@ span[class*="label"]{display:block;color:#71827b;font-size:13px}
 span[class*="value"]{display:block;color:#124734;font-weight:800;font-size:20px;margin-top:4px}
 [class*="stat"] *{display:block;text-align:center}
 [class*="card"] *{display:block;text-align:center}
+section strong, section span {display:block; text-align:center;}
