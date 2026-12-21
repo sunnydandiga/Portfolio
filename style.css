@@ -44,3 +44,15 @@ footer a{color:#dce8e2;text-decoration:none}
 [class*="stat"]{flex:1 1 140px;padding:18px 12px}
 span[class*="label"]{display:block;color:#71827b;font-size:13px}
 span[class*="value"]{display:block;color:#124734;font-weight:800;font-size:20px;margin-top:4px}
+}
+.reveal,[class*="card"]{position:static;transform:none;height:auto}
+.hero-visual{margin-top:32px}
+.portrait-card{height:150px;display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:700;color:#124734}
+.floating-card{display:flex;align-items:center;justify-content:center;gap:12px;max-width:340px;margin:14px auto;text-align:left}
+.floating-card small,.floating-card strong{display:block}
+.card-icon{font-size:24px}
+.metrics{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:24px}
+.metrics article{background:#fff;border:1px solid #e3ddd2;border-radius:16px;padding:16px 20px;min-width:130px}
+.metrics strong{display:block;font-size:26px;color:#124734}
+.metrics span{display:block;color:#718297;font-size:14px}
+.orbit,.circuit,.status-dot{display:none}
