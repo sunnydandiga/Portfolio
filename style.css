@@ -624,3 +624,18 @@ footer .brand-mark { width: 38px; height: 38px; }
   .reveal { transition: none; }
 }
 imgfposition:absolute;width:100%;height:100%;object-fit:cover;}
+imgftop:0;left:0;}img
+{
+  position:absolute;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+}
